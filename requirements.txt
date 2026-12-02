@@ -1,3 +1,3 @@
 streamlit
 databricks-sdk>=0.38.0
-pandasrequirements.txt
+pandas
