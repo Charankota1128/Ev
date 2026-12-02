@@ -29,7 +29,7 @@ import streamlit as st
 #     principal OAuth (no hardcoded tokens or host URLs). ---
 from databricks.sdk import WorkspaceClient
 from databricks.sdk.errors import DatabricksError, PermissionDenied
-from databricks.sdk.service.genie import MessageStatus
+from databricks.sdk.service.dashboards import MessageStatus
 
 # ---------------------------------------------------------------------------
 # Page configuration (must be the first Streamlit call)
