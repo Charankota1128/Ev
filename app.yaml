@@ -1,5 +1,12 @@
-command: ['streamlit', 'run', 'app.py']
+command:
+  - "streamlit"
+  - "run"
+  - "app.py"
 
 env:
-  - name: GENIE_SPACE_ID
-    value: '01f1ec811f5e1a818a7abeb8b988d288'
+  - name: "GENIE_SPACE_ID"
+    valueFrom: "genie-space"
+  - name: "SQL_WAREHOUSE_ID"
+    valueFrom: "sql-warehouse"
+  - name: "STREAMLIT_GATHER_USAGE_STATS"
+    value: "false"
